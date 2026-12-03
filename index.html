@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plop Physics</title>
+<meta name="description" content="Balls that split, merge and pop. Short physics simulation videos, a new one every day.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#14102e; --bg2:#2a1d6e; --ink:#f4f1ff; --soft:#bdb3ee; --pink:#ff4678; }
+  * { box-sizing:border-box; margin:0; }
+  body { min-height:100vh; font-family:Outfit,system-ui,sans-serif; color:var(--ink);
+         background:radial-gradient(circle at 50% 30%, var(--bg2), var(--bg) 70%);
+         display:flex; flex-direction:column; align-items:center; justify-content:center; padding:48px 24px; text-align:center; }
+  img { width:148px; height:148px; border-radius:50%; box-shadow:0 18px 50px rgba(0,0,0,.45); }
+  h1 { font-size:clamp(40px,8vw,64px); margin-top:28px; letter-spacing:-.5px; }
+  p.tag { color:var(--soft); font-size:21px; margin-top:6px; }
+  nav { display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:34px; }
+  nav a { color:var(--ink); text-decoration:none; border:1.5px solid rgba(255,255,255,.22); border-radius:999px;
+          padding:11px 22px; font-weight:700; transition:background .15s, border-color .15s; }
+  nav a:hover { background:rgba(255,255,255,.08); border-color:var(--pink); }
+  footer { margin-top:56px; color:var(--soft); font-size:14px; }
+  footer a { color:var(--soft); }
+</style>
+</head>
+<body>
+  <img src="logo.png" alt="Plop Physics jelly mascot">
+  <h1>Plop Physics</h1>
+  <p class="tag">balls that split, merge and pop · a new one every day</p>
+  <nav>
+    <a href="https://www.youtube.com/@PlopPhysics">YouTube</a>
+    <a href="https://www.instagram.com/plop.physics/">Instagram</a>
+  </nav>
+  <footer><a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>
